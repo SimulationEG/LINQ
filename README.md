@@ -55,6 +55,22 @@ var db = LmsDb.CreateSeeded(seed: 42);
 - `Models/{Academic,Identity,Delivery,...}/` — one class per file (38 entities)  
 - `Data/LmsDb.cs` — every `*List`  
 - `Data/LmsSeeder.cs` + `Data/Seed/LmsSeeder.*.cs` — partial seeder by area  
+- `Data/Seed/LmsSeeder.Navigations.cs` — wires EF-style navigations after seed  
 - `Program.cs` — sample LINQ demos  
+
+## Navigations (EF Core style)
+
+Every entity keeps its FK ids **and** has navigations (single item + lists) filled after seed:
+
+```csharp
+// Instead of join:
+db.EnrollmentList
+  .Where(e => e.FinalScore >= 90)
+  .Select(e => new {
+      e.Student.User.FirstName,
+      Course = e.Section.Course.Title,
+      Dept = e.Section.Course.Department.Name
+  });
+```
 
 Org: **SimulationEG**

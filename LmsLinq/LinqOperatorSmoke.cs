@@ -34,6 +34,10 @@ public static class LinqOperatorSmoke
         Ok("Select", db.UserList.Select(u => u.Email).Any());
         Ok("SelectMany (enrollments per student via join)",
             db.StudentList.SelectMany(s => db.EnrollmentList.Where(e => e.StudentId == s.Id).Take(1)).Any());
+        Ok("SelectMany (enrollments via navigation)",
+            db.StudentList.SelectMany(s => s.Enrollments.Take(1)).Any());
+        Ok("Navigation graph (Enrollment -> Section -> Course -> Department)",
+            db.EnrollmentList.Select(e => e.Section.Course.Department.Name).Any());
 
         // Joining
         Ok("Join",

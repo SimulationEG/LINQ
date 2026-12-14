@@ -1,4 +1,4 @@
-﻿namespace LmsLinq.Models;
+namespace LmsLinq.Models;
 
 public sealed class SectionMeetingSlot
 {
@@ -7,5 +7,7 @@ public sealed class SectionMeetingSlot
     public char DayCode { get; set; }
     public TimeOnly StartTime { get; set; }
     public TimeOnly EndTime { get; set; }
-}
 
+    // Navigations
+    public Section Section { get; set; } = null!;
+}

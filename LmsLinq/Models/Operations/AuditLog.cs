@@ -1,4 +1,4 @@
-﻿namespace LmsLinq.Models;
+namespace LmsLinq.Models;
 
 public sealed class AuditLog
 {
@@ -13,5 +13,7 @@ public sealed class AuditLog
     public string? OldValuesJson { get; set; }
     public string? NewValuesJson { get; set; }
     public string? ClientIpAddress { get; set; }
-}
 
+    // Navigations
+    public User? ActorUser { get; set; }
+}

@@ -1,4 +1,4 @@
-﻿namespace LmsLinq.Models;
+namespace LmsLinq.Models;
 
 public sealed class CoursePrerequisite
 {
@@ -6,5 +6,8 @@ public sealed class CoursePrerequisite
     public int CourseId { get; set; }
     public int PrerequisiteCourseId { get; set; }
     public decimal MinimumGradePercent { get; set; } = 60;
-}
 
+    // Navigations
+    public Course Course { get; set; } = null!;
+    public Course PrerequisiteCourse { get; set; } = null!;
+}

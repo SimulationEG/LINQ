@@ -1,4 +1,4 @@
-﻿namespace LmsLinq.Models;
+namespace LmsLinq.Models;
 
 public sealed class LearningResource
 {
@@ -10,5 +10,8 @@ public sealed class LearningResource
     public short SortOrder { get; set; }
     public bool IsDownloadable { get; set; }
     public byte ResourceType { get; set; }
-}
 
+    // Navigations
+    public Lesson Lesson { get; set; } = null!;
+    public List<LearningResourceVersion> Versions { get; set; } = [];
+}
