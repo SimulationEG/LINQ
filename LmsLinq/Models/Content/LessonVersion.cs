@@ -16,4 +16,6 @@ public sealed class LessonVersion
     // Navigations
     public Lesson Lesson { get; set; } = null!;
     public User PublishedByUser { get; set; } = null!;
+
+    public override string ToString() => $"LessonVersion {Id} LessonId={LessonId} v{VersionNumber}";
 }

@@ -19,4 +19,6 @@ public sealed class Payment
     public Invoice Invoice { get; set; } = null!;
     public PaymentMethod PaymentMethod { get; set; } = null!;
     public User CreatedByUser { get; set; } = null!;
+
+    public override string ToString() => $"Payment {Id} Amount={Amount} {CurrencyCode} Status={Status}";
 }

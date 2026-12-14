@@ -11,4 +11,6 @@ public sealed class SectionInstructor
     // Navigations
     public Section Section { get; set; } = null!;
     public InstructorProfile Instructor { get; set; } = null!;
+
+    public override string ToString() => $"SectionInstructor Section={SectionId} Instructor={InstructorId}";
 }

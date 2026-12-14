@@ -15,4 +15,6 @@ public sealed class AcademicTerm
     // Navigations
     public List<Section> Sections { get; set; } = [];
     public List<Invoice> Invoices { get; set; } = [];
+
+    public override string ToString() => $"{TermCode} — {Name} (Id={Id})";
 }

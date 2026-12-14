@@ -14,4 +14,6 @@ public sealed class ProgramMembership
     public StudentProfile Student { get; set; } = null!;
     public AcademicProgram Program { get; set; } = null!;
     public List<Enrollment> Enrollments { get; set; } = [];
+
+    public override string ToString() => $"Membership Student={StudentId} Program={ProgramId} Active={IsActive}";
 }

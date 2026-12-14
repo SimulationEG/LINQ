@@ -24,4 +24,6 @@ public sealed class Assessment
     public User CreatedByUser { get; set; } = null!;
     public List<AssessmentQuestion> AssessmentQuestions { get; set; } = [];
     public List<AssessmentAttempt> Attempts { get; set; } = [];
+
+    public override string ToString() => $"{Title} (Id={Id}, Max={MaximumScore}, Published={IsPublished})";
 }

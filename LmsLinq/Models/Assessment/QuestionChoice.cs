@@ -11,4 +11,6 @@ public sealed class QuestionChoice
     // Navigations
     public Question Question { get; set; } = null!;
     public List<AttemptAnswer> SelectedInAnswers { get; set; } = [];
+
+    public override string ToString() => $"Choice {SortOrder}: {(ChoiceText.Length > 40 ? ChoiceText[..40] + "…" : ChoiceText)} Correct={IsCorrect}";
 }

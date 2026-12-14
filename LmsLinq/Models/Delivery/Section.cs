@@ -22,4 +22,6 @@ public sealed class Section
     public List<Assessment> Assessments { get; set; } = [];
     public List<AttendanceSession> AttendanceSessions { get; set; } = [];
     public List<Announcement> Announcements { get; set; } = [];
+
+    public override string ToString() => $"{SectionCode} CourseId={CourseId} Cap={Capacity} Status={Status}";
 }

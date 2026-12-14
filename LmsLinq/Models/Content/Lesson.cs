@@ -15,4 +15,6 @@ public sealed class Lesson
     public CourseModule Module { get; set; } = null!;
     public List<LessonVersion> Versions { get; set; } = [];
     public List<LearningResource> Resources { get; set; } = [];
+
+    public override string ToString() => $"Lesson {SortOrder}: {Title} (ModuleId={ModuleId})";
 }

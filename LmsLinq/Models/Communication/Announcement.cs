@@ -16,4 +16,6 @@ public sealed class Announcement
     // Navigations
     public Section? Section { get; set; }
     public User CreatedByUser { get; set; } = null!;
+
+    public override string ToString() => $"{Title} (Id={Id}, Status={Status})";
 }

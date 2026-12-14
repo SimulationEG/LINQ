@@ -12,4 +12,6 @@ public sealed class CourseModule
     // Navigations
     public Course Course { get; set; } = null!;
     public List<Lesson> Lessons { get; set; } = [];
+
+    public override string ToString() => $"Module {SortOrder}: {Title} (CourseId={CourseId})";
 }

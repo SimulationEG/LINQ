@@ -18,4 +18,6 @@ public sealed class Question
     public List<QuestionChoice> Choices { get; set; } = [];
     public List<AssessmentQuestion> AssessmentQuestions { get; set; } = [];
     public List<AttemptAnswer> AttemptAnswers { get; set; } = [];
+
+    public override string ToString() => $"Q{Id}: {(Prompt.Length > 60 ? Prompt[..60] + "…" : Prompt)}";
 }

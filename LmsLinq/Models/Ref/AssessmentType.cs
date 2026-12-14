@@ -13,4 +13,6 @@ public sealed class AssessmentType
 
     // Navigations
     public List<Assessment> Assessments { get; set; } = [];
+
+    public override string ToString() => $"{Code} — {Name}";
 }

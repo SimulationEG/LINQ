@@ -12,4 +12,6 @@ public sealed class PaymentMethod
 
     // Navigations
     public List<Payment> Payments { get; set; } = [];
+
+    public override string ToString() => $"{Code} — {Name}";
 }

@@ -30,4 +30,6 @@ public sealed class User
     public List<Payment> PaymentsCreated { get; set; } = [];
     public List<LessonVersion> LessonVersionsPublished { get; set; } = [];
     public List<LearningResourceVersion> ResourceVersionsPublished { get; set; } = [];
+
+    public override string ToString() => $"{FirstName} {LastName} <{Email}> (Id={Id})";
 }

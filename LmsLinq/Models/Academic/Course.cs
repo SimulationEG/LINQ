@@ -20,4 +20,6 @@ public sealed class Course
     public List<CourseModule> Modules { get; set; } = [];
     public List<Section> Sections { get; set; } = [];
     public List<Question> Questions { get; set; } = [];
+
+    public override string ToString() => $"{Code} — {Title} (Id={Id})";
 }

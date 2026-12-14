@@ -11,4 +11,6 @@ public sealed class Role
 
     // Navigations
     public List<UserRole> UserRoles { get; set; } = [];
+
+    public override string ToString() => $"{Code} — {Name}";
 }

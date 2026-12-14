@@ -19,4 +19,6 @@ public sealed class AssessmentAttempt
     public Enrollment Enrollment { get; set; } = null!;
     public User? GradedByUser { get; set; }
     public List<AttemptAnswer> Answers { get; set; } = [];
+
+    public override string ToString() => $"Attempt #{AttemptNumber} AssessmentId={AssessmentId} Score={Score} Status={Status}";
 }

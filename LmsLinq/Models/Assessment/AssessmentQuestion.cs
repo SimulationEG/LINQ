@@ -11,4 +11,6 @@ public sealed class AssessmentQuestion
     // Navigations
     public Assessment Assessment { get; set; } = null!;
     public Question Question { get; set; } = null!;
+
+    public override string ToString() => $"AQ AssessmentId={AssessmentId} Q={QuestionId} Points={Points}";
 }

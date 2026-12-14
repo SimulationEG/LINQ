@@ -10,4 +10,6 @@ public sealed class SectionMeetingSlot
 
     // Navigations
     public Section Section { get; set; } = null!;
+
+    public override string ToString() => $"Meet {DayCode} {StartTime}-{EndTime} Section={SectionId}";
 }

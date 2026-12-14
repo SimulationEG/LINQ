@@ -12,4 +12,6 @@ public sealed class AttendanceStatus
 
     // Navigations
     public List<AttendanceRecord> Records { get; set; } = [];
+
+    public override string ToString() => $"{Code} — {Name}";
 }

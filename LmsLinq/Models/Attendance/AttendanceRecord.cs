@@ -16,4 +16,6 @@ public sealed class AttendanceRecord
     public Enrollment Enrollment { get; set; } = null!;
     public AttendanceStatus AttendanceStatus { get; set; } = null!;
     public User RecordedByUser { get; set; } = null!;
+
+    public override string ToString() => $"Attendance Enrollment={EnrollmentId} StatusId={AttendanceStatusId} Late={MinutesLate}m";
 }

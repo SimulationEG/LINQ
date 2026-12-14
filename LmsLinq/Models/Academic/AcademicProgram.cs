@@ -16,4 +16,6 @@ public sealed class AcademicProgram
     public Department Department { get; set; } = null!;
     public List<ProgramCourse> ProgramCourses { get; set; } = [];
     public List<ProgramMembership> Memberships { get; set; } = [];
+
+    public override string ToString() => $"{Code} — {Name} (Id={Id})";
 }

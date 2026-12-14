@@ -15,4 +15,6 @@ public sealed class InstructorProfile
     public User User { get; set; } = null!;
     public Department Department { get; set; } = null!;
     public List<SectionInstructor> SectionAssignments { get; set; } = [];
+
+    public override string ToString() => $"{EmployeeNumber} {AcademicTitle} (UserId={UserId})";
 }

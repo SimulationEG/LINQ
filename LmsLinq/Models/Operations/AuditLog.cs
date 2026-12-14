@@ -16,4 +16,6 @@ public sealed class AuditLog
 
     // Navigations
     public User? ActorUser { get; set; }
+
+    public override string ToString() => $"{OccurredAtUtc:u} {ActionCode} {EntitySchema}.{EntityName}#{EntityKey}";
 }

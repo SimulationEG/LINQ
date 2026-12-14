@@ -17,4 +17,6 @@ public sealed class StudentProfile
     public List<ProgramMembership> Memberships { get; set; } = [];
     public List<Enrollment> Enrollments { get; set; } = [];
     public List<Invoice> Invoices { get; set; } = [];
+
+    public override string ToString() => $"{StudentNumber} GPA={CurrentGpa} (UserId={UserId})";
 }

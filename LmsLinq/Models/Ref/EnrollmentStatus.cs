@@ -13,4 +13,6 @@ public sealed class EnrollmentStatus
 
     // Navigations
     public List<Enrollment> Enrollments { get; set; } = [];
+
+    public override string ToString() => $"{Code} — {Name}";
 }

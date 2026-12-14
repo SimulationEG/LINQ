@@ -14,4 +14,6 @@ public sealed class LearningResource
     // Navigations
     public Lesson Lesson { get; set; } = null!;
     public List<LearningResourceVersion> Versions { get; set; } = [];
+
+    public override string ToString() => $"Resource {Id}: {Title}";
 }

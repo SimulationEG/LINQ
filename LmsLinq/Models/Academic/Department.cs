@@ -14,4 +14,6 @@ public sealed class Department
     public List<AcademicProgram> Programs { get; set; } = [];
     public List<Course> Courses { get; set; } = [];
     public List<InstructorProfile> Instructors { get; set; } = [];
+
+    public override string ToString() => $"{Code} — {Name} (Id={Id})";
 }

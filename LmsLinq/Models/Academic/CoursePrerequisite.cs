@@ -10,4 +10,6 @@ public sealed class CoursePrerequisite
     // Navigations
     public Course Course { get; set; } = null!;
     public Course PrerequisiteCourse { get; set; } = null!;
+
+    public override string ToString() => $"Prereq CourseId={CourseId} <- {PrerequisiteCourseId} (min {MinimumGradePercent}%)";
 }

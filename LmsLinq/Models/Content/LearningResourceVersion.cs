@@ -18,4 +18,6 @@ public sealed class LearningResourceVersion
     // Navigations
     public LearningResource LearningResource { get; set; } = null!;
     public User PublishedByUser { get; set; } = null!;
+
+    public override string ToString() => $"ResourceVersion {Id} ResourceId={LearningResourceId} v{VersionNumber}";
 }

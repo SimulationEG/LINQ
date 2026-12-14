@@ -11,4 +11,6 @@ public sealed class ProgramCourse
     // Navigations
     public AcademicProgram Program { get; set; } = null!;
     public Course Course { get; set; } = null!;
+
+    public override string ToString() => $"ProgramCourse ProgramId={ProgramId} CourseId={CourseId} Required={IsRequired}";
 }

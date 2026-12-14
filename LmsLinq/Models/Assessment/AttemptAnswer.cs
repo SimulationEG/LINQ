@@ -15,4 +15,6 @@ public sealed class AttemptAnswer
     public AssessmentAttempt AssessmentAttempt { get; set; } = null!;
     public Question Question { get; set; } = null!;
     public QuestionChoice? SelectedChoice { get; set; }
+
+    public override string ToString() => $"Answer Attempt={AssessmentAttemptId} Q={QuestionId} Points={AwardedPoints}";
 }

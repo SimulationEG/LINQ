@@ -20,4 +20,6 @@ public sealed class Invoice
     public AcademicTerm Term { get; set; } = null!;
     public List<InvoiceItem> Items { get; set; } = [];
     public List<Payment> Payments { get; set; } = [];
+
+    public override string ToString() => $"{InvoiceNumber} Total={TotalAmount} Paid={PaidAmount} {CurrencyCode} Status={Status}";
 }

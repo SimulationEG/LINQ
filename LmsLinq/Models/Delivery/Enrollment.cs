@@ -22,4 +22,6 @@ public sealed class Enrollment
     public List<AssessmentAttempt> AssessmentAttempts { get; set; } = [];
     public List<AttendanceRecord> AttendanceRecords { get; set; } = [];
     public List<InvoiceItem> InvoiceItems { get; set; } = [];
+
+    public override string ToString() => $"Enrollment {Id} Student={StudentId} Section={SectionId} Score={FinalScore} Grade={FinalGrade}";
 }

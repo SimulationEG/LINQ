@@ -14,4 +14,6 @@ public sealed class InvoiceItem
     // Navigations
     public Invoice Invoice { get; set; } = null!;
     public Enrollment? Enrollment { get; set; }
+
+    public override string ToString() => $"Item {Description} Qty={Quantity} @{UnitPrice}";
 }

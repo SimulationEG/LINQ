@@ -15,4 +15,6 @@ public sealed class AttendanceSession
     public Section Section { get; set; } = null!;
     public User CreatedByUser { get; set; } = null!;
     public List<AttendanceRecord> Records { get; set; } = [];
+
+    public override string ToString() => $"Session {SessionDate} SectionId={SectionId} Topic={Topic}";
 }

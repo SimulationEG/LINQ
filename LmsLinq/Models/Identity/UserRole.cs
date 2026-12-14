@@ -13,4 +13,6 @@ public sealed class UserRole
     public User User { get; set; } = null!;
     public Role Role { get; set; } = null!;
     public User? AssignedByUser { get; set; }
+
+    public override string ToString() => $"UserRole User={UserId} Role={RoleId}";
 }
